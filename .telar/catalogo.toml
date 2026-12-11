@@ -29,3 +29,13 @@ leer = []
 escribir = ["~/.local/state/nino34"]
 red = ["climatereanalyzer.org", "www.ncei.noaa.gov", "pypi.org (uv, para el mapa)"]
 ordenes = []
+
+[modulos.cielo]
+descripcion = "el cielo de cualquier lugar y momento, en catorce proyecciones, y su carta astral: estrellas, constelaciones, Sol, Luna, planetas, casas y aspectos"
+fuente = "https://github.com/nicorivas/telar-cielo"
+version = "v0.3.0"
+autor = "Nicolás Rivas"
+telar = ">=0.18.0"
+
+[modulos.cielo.permisos]
+red = false
