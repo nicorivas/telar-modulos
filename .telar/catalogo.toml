@@ -17,15 +17,13 @@ red = false
 ordenes = []
 
 [modulos.nino34]
-descripcion = "La temperatura del mar en Niño 3.4 y el mapa del Pacífico, en una pestaña del dashboard, cada mañana."
+descripcion = "la temperatura del mar en Niño 3.4 y el mapa del Pacífico"
 fuente = "https://github.com/nicorivas/telar-nino34"
-version = "v0.1.0"
+version = "v0.3.0"
 autor = "nicorivas"
 etiquetas = ["clima", "datos", "pestaña", "periódico"]
-telar = ">=0.6"
+telar = ">=0.19.0"
 
 [modulos.nino34.permisos]
-leer = []
 escribir = ["~/.local/state/nino34"]
-red = ["climatereanalyzer.org", "www.ncei.noaa.gov", "pypi.org (uv, para el mapa)"]
-ordenes = []
+red = ["climatereanalyzer.org", "pypi.org (uv, para el mapa)", "www.ncei.noaa.gov"]
